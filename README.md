@@ -107,6 +107,19 @@ The **JVM microservices framework market** is estimated at **$8.5B+ annually** (
 
 ---
 
+## 💖 Support
+
+Thank you for checking out this curated list! If you found it helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own curated list
+- 📢 **Sharing** with colleagues and on social media
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every bit helps maintain and improve this resource!
+
+Your support keeps this project alive and updated. 🙏
+
+---
+
 <p align="center">
   <strong>Made for platform engineers, backend developers, and architects evaluating JVM microservices framework infrastructure.</strong> 🛠️<br>
   Let's make JVM framework choices more open, version-aware, and honestly scoped. 🎯
